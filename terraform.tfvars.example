@@ -1,0 +1,7 @@
+project_id="PROJECT_ID_GCP"
+#region="europe-west1"
+#zone="europe-west1-b"
+#instance_name="vm-openclaw"
+#machine_type="e2-medium"
+ssh_username = "david"
+ssh_public_key = "PUBLIC_KEY"
